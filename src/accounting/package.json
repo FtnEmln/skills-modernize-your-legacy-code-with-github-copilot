@@ -1,0 +1,9 @@
+{
+  "name": "legacy-accounting-modernized",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test"
+  }
+}
