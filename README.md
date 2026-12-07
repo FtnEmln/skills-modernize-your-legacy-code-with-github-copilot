@@ -12,3 +12,9 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 ---
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+
+## COBOL source files
+
+- `data.cob` defines the data structures and working-storage fields used by the program.
+- `main.cob` is the program entry point and coordinates the application’s overall flow.
+- `operations.cob` contains the operational logic called by the main program.
